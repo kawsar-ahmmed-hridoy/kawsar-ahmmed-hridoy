@@ -1,5 +1,5 @@
 <div align="center">
-# Hi, I'm Kawsar Ahmmed Hridoy 👋
+<h1>Hi, I'm Kawsar Ahmmed Hridoy</h1>
 
 **Software Engineer | Full-Stack & AI Enthusiast**
 
