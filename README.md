@@ -1,7 +1,4 @@
 <div align="center">
-
-<img src="https://wallpapers-clan.com/wp-content/uploads/2024/08/dc-comics-batman-rain-gif-desktop-wallpaper-preview.gif" alt="Hridoy" width="50%"/>
-
 # Hi, I'm Kawsar Ahmmed Hridoy 👋
 
 **Software Engineer | Full-Stack & AI Enthusiast**
